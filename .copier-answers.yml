@@ -1,0 +1,13 @@
+_commit: v1.6.0
+_src_path: gh:superlinear-ai/substrate
+author_email: me@yotamhaimovitch.com
+author_name: Yotam Haimovitch
+project_description: Hello World! using copier & uv
+project_name: HelloCopier
+project_type: app
+project_url: https://github.com/yotam4h/hellocopier
+python_version: '3.12'
+typing: strict
+with_conventional_commits: true
+with_fastapi_api: true
+with_typer_cli: false
